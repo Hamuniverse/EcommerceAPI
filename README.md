@@ -177,6 +177,6 @@ EcommerceAPI/
 
 ## Video Presentasi
 
-[Link Video Presentasi] (Menyusul)
+https://youtu.be/KAvRAIfE5vQ
 
 ---
